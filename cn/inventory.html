@@ -11,6 +11,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="alternate" hreflang="en" href="https://www.lpseaspark.com/inventory.html">
 <link rel="alternate" hreflang="zh-CN" href="https://www.lpseaspark.com/cn/inventory.html">
+<link rel="alternate" hreflang="es" href="https://www.lpseaspark.com/es/inventory.html">
+<link rel="alternate" hreflang="ru" href="https://www.lpseaspark.com/ru/inventory.html">
+<link rel="alternate" hreflang="fa" href="https://www.lpseaspark.com/fa/inventory.html">
+<link rel="alternate" hreflang="ar" href="https://www.lpseaspark.com/ar/inventory.html">
+<link rel="alternate" hreflang="x-default" href="https://www.lpseaspark.com/inventory.html">
 <link rel="stylesheet" href="../css/site.css">
 </head>
 <body>
@@ -22,7 +27,7 @@
 <header class="nav"><div class="wrap">
   <a class="logo" href="index.html"><img src="../images/logo-white.png" alt="海焱 SeaSpark" width="130" height="40"></a>
   <ul><li><a href="index.html#bonded">保税维修</a></li><li><a href="inventory.html" class="on">现货机组</a></li><li><a href="specs.html">技术参数</a></li><li><a href="index.html#reman">再制造</a></li><li><a href="cases.html">项目案例</a></li><li><a href="about.html">关于我们</a></li><li><a href="#contact">联系我们</a></li></ul>
-  <div class="lang" aria-label="语言"><a href="../inventory.html" hreflang="en" lang="en">EN</a><a class="on" aria-current="true">中文</a></div>
+  <div class="lang"><button type="button" aria-haspopup="true" aria-label="Language"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.4 2.2 2.4 12.8 0 15M10 2.5c-2.4 2.2-2.4 12.8 0 15"/></svg><span>中文</span><svg class="cv" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></button><ul><li><a href="../inventory.html" hreflang="en" lang="en">English</a></li><li><a href="../cn/inventory.html" hreflang="zh-CN" lang="zh-CN" class="on" aria-current="true">中文</a></li><li><a href="../es/inventory.html" hreflang="es" lang="es">Español</a></li><li><a href="../ru/inventory.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="../fa/inventory.html" hreflang="fa" lang="fa">فارسی</a></li><li><a href="../ar/inventory.html" hreflang="ar" lang="ar">العربية</a></li></ul></div>
   <a class="btn btn-orange" href="#contact">获取报价</a>
   <button class="menu-btn" type="button" aria-label="菜单" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
@@ -127,22 +132,22 @@ const WA = "8618976405545";
 
 (() => {
   const grid = document.getElementById('grid'), cnt = document.getElementById('cnt');
-  const ZH={'Diesel':'柴油','Gas':'燃气','Prime':'主用','Standby':'备用','Rebuilt':'已再制造','Ask us':'请咨询','Unused stock':'全新未用','New, unused':'全新未用','Overhauled':'已大修','Built 2007':'2007 年出厂','Rated 2,250 bhp (1,678 kW) at 1,900 rpm':'额定 2,250 马力（1,678 kW）/ 1,900 rpm','Natural gas / biogas':'天然气 / 沼气','Silent canopy':'静音箱式','Multiple units, sold as a plant. Built by New Sulzer Diesel France.':'多台机组，整厂出售。法国 New Sulzer Diesel 制造。','Diesel power plant sets':'柴油电站机组'};
-  const Z=s=>s==null?s:(ZH[s]||String(s).replace(/ h$/,' 小时').replace(/^(\d[\d,–+]*)\s?h$/,'$1 小时'));
-  const COND = {reman:'再制造', used:'二手', new:'全新未用'};
-  const KIND = {genset:'发电机组', engine:'发动机'};
+  const T = {"reman": "再制造", "used": "二手", "unused": "全新未用", "genset": "发电机组", "engine": "发动机", "asis": "现状出售 · 待大修", "photos": "张照片", "video": "运行视频", "por": "功率请咨询", "hours": "小时数", "volts": "电压", "empty": "没有符合筛选条件的机组。请告知您的需求，我们为您查询最新库存。", "photo": "照片", "view_video": "查看视频", "view_photo": "查看照片", "vid": "视频", "brand": "品牌", "model": "型号", "type": "类型", "cond": "机况", "power": "功率", "onreq": "请咨询", "freq": "频率", "volt": "电压", "speed": "转速", "hrs": "运行小时 / 状态", "fuel": "燃料", "note": "备注", "msg": "您好，我对现货机组 {n}（编号：{id}）感兴趣，请发送照片、运行小时数和报价。", "ref": "编号", "subj": "现货咨询", "w_asis": "<b>按现状出售，适合大修后使用。</b>我们可在发运前于海南工厂对该机组进行再制造和重新喷漆。再制造机组享有 1 年 / 1,000 小时质保。", "w_link": "了解再制造流程", "w_reman": "<b>质保：</b>1 年或 1,000 运行小时。", "w_used": "<b>按验机现状出售，不提供质保。</b>购买前可安排到场或视频验机。", "w_new": "<b>全新未用库存。</b>欢迎索取全套文件和机况报告。", "wa": "通过 WhatsApp 咨询此机组", "email": "发送邮件", "h": "小时", "z": {"Diesel": "柴油", "Gas": "燃气", "Prime": "主用", "Standby": "备用", "Rebuilt": "已再制造", "Ask us": "请咨询", "Unused stock": "全新未用", "New, unused": "全新未用", "Overhauled": "已大修", "Built 2007": "2007 年出厂", "Rated 2,250 bhp (1,678 kW) at 1,900 rpm": "额定 2,250 马力（1,678 kW）/ 1,900 rpm", "Natural gas / biogas": "天然气 / 沼气", "Silent canopy": "静音箱式", "Multiple units, sold as a plant. Built by New Sulzer Diesel France.": "多台机组，整厂出售。法国 New Sulzer Diesel 制造。", "Diesel power plant sets": "柴油电站机组"}};
+  const Z = s => s == null ? s : (T.z[s] || String(s).replace(/ h$/, ' ' + T.h));
+  const COND = {reman:T.reman, used:T.used, new:T.unused};
+  const KIND = {genset:T.genset, engine:T.engine};
   const f = {brand:'all', cond:'all', pw:'all'};
   const fmt = n => n.toLocaleString('en-US');
   const name = u => `${u.brand === 'Caterpillar' ? 'Cat' : u.brand} ${Z(u.model)}`;
   const play = '<svg viewBox="0 0 12 12" fill="currentColor"><path d="M2 1l9 5-9 5z"/></svg>';
   const card = u => `<button class="sc" type="button" data-id="${u.id}">
     <div class="im"><img src="../images/stock/${u.id}/card.jpg" alt="${name(u)} ${u.kw ? u.kw + ' kW' : ''}" loading="lazy" width="800" height="600">
-      <span class="badge ${u.asis ? 'asis' : u.cond}">${u.asis ? '现状出售 · 待大修' : COND[u.cond]}</span>
-      <span class="cnt">${u.n} 张照片</span>
-      ${u.video ? `<span class="vid">${play}运行视频</span>` : ''}</div>
+      <span class="badge ${u.asis ? 'asis' : u.cond}">${u.asis ? T.asis : COND[u.cond]}</span>
+      <span class="cnt">${u.n} ${T.photos}</span>
+      ${u.video ? `<span class="vid">${play}${T.video}</span>` : ''}</div>
     <div class="bd"><small>${u.brand} · ${KIND[u.kind]} · ${Z(u.fuel)}</small><h3>${Z(u.model)}</h3>
-      <div class="pw">${u.kw ? `<b>${fmt(u.kw)}</b><span>kW</span>` : '<b class="na">功率请咨询</b>'}${u.rating ? `<i>${Z(u.rating)}</i>` : ''}</div>
-      <dl><div><dt>小时数</dt><dd>${Z(u.hrs) || '—'}</dd></div><div><dt>Hz</dt><dd>${u.hz || '—'}</dd></div><div><dt>电压</dt><dd>${u.v || '—'}</dd></div></dl>
+      <div class="pw">${u.kw ? `<b>${fmt(u.kw)}</b><span>kW</span>` : `<b class="na">${T.por}</b>`}${u.rating ? `<i>${Z(u.rating)}</i>` : ''}</div>
+      <dl><div><dt>${T.hours}</dt><dd>${Z(u.hrs) || '—'}</dd></div><div><dt>Hz</dt><dd>${u.hz || '—'}</dd></div><div><dt>${T.volts}</dt><dd>${u.v || '—'}</dd></div></dl>
     </div></button>`;
   const ok = u => {
     if (f.brand !== 'all') { if (f.brand === 'gas' ? u.fuel !== 'Gas' : u.brand !== f.brand) return false; }
@@ -152,7 +157,7 @@ const WA = "8618976405545";
   };
   const render = () => {
     const list = UNITS.filter(ok);
-    grid.innerHTML = list.length ? list.map(card).join('') : '<div class="empty">没有符合筛选条件的机组。请告知您的需求，我们为您查询最新库存。</div>';
+    grid.innerHTML = list.length ? list.map(card).join('') : `<div class="empty">${T.empty}</div>`;
     cnt.textContent = list.length;
   };
   document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
@@ -167,7 +172,7 @@ const WA = "8618976405545";
   let media = [], idx = 0, cur = null;
   const show = i => {
     idx = (i + media.length) % media.length; const m = media[idx];
-    main.innerHTML = m.v ? `<video src="${m.src}" poster="${m.poster}" controls playsinline autoplay muted></video>` : `<img src="${m.src}" alt="${name(cur)} 照片 ${idx + 1}">`;
+    main.innerHTML = m.v ? `<video src="${m.src}" poster="${m.poster}" controls playsinline autoplay muted></video>` : `<img src="${m.src}" alt="${name(cur)} ${T.photo} ${idx + 1}">`;
     th.querySelectorAll('button').forEach((b,k) => b.setAttribute('aria-current', k === idx));
   };
   const open = id => {
@@ -175,17 +180,17 @@ const WA = "8618976405545";
     media = [];
     for (let i = 1; i <= u.n; i++) media.push({src:`../images/stock/${u.id}/${i}.jpg`});
     if (u.video) media.splice(1, 0, {v:1, src:`../videos/stock/${u.video}.mp4`, poster:`../images/stock/${u.id}/1.jpg`});
-    th.innerHTML = media.map((m,k) => `<button type="button" aria-label="查看${m.v ? '视频' : '照片 ' + (k+1)}"><img src="${m.v ? m.poster : m.src}" alt="" loading="lazy">${m.v ? '<span class="pl">视频</span>' : ''}</button>`).join('');
+    th.innerHTML = media.map((m,k) => `<button type="button" aria-label="${m.v ? T.view_video : T.view_photo + ' ' + (k+1)}"><img src="${m.v ? m.poster : m.src}" alt="" loading="lazy">${m.v ? `<span class="pl">${T.vid}</span>` : ''}</button>`).join('');
     th.querySelectorAll('button').forEach((b,k) => b.addEventListener('click', () => show(k)));
-    const rows = [['品牌', u.brand], ['型号', Z(u.model)], ['类型', KIND[u.kind]], ['机况', COND[u.cond]], ['功率', u.kw ? `${fmt(u.kw)} kW${u.rating ? '（' + Z(u.rating) + '）' : ''}` : '请咨询'],
-      ['频率', u.hz ? u.hz + ' Hz' : ''], ['电压', u.v ? u.v + ' V' : ''], ['转速', u.rpm ? fmt(+u.rpm) + ' rpm' : ''], ['运行小时 / 状态', Z(u.hrs)], ['燃料', Z(u.fuel)], ['备注', Z(u.note) || '']].filter(r => r[1]);
-    const msg = encodeURIComponent(`您好，我对现货机组 ${name(u)}${u.kw ? ' ' + u.kw + ' kW' : ''}（编号：${u.id}）感兴趣，请发送照片、运行小时数和报价。`);
-    info.innerHTML = `<small>编号 ${u.id.toUpperCase()}</small><h2 id="mTitle">${name(u)}</h2>
-      <div class="pw">${u.kw ? `<b>${fmt(u.kw)}</b><span>kW</span>` : '<b style="font-size:30px">功率请咨询</b>'}</div>
+    const rows = [[T.brand, u.brand], [T.model, Z(u.model)], [T.type, KIND[u.kind]], [T.cond, COND[u.cond]], [T.power, u.kw ? `${fmt(u.kw)} kW${u.rating ? ' (' + Z(u.rating) + ')' : ''}` : T.onreq],
+      [T.freq, u.hz ? u.hz + ' Hz' : ''], [T.volt, u.v ? u.v + ' V' : ''], [T.speed, u.rpm ? fmt(+u.rpm) + ' rpm' : ''], [T.hrs, Z(u.hrs)], [T.fuel, Z(u.fuel)], [T.note, Z(u.note) || '']].filter(r => r[1]);
+    const msg = encodeURIComponent(T.msg.replace('{n}', name(u) + (u.kw ? ' ' + u.kw + ' kW' : '')).replace('{id}', u.id));
+    info.innerHTML = `<small>${T.ref} ${u.id.toUpperCase()}</small><h2 id="mTitle">${name(u)}</h2>
+      <div class="pw">${u.kw ? `<b>${fmt(u.kw)}</b><span>kW</span>` : `<b style="font-size:30px">${T.por}</b>`}</div>
       <table>${rows.map(r => `<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</table>
-      <div class="wr">${u.asis ? '<b>按现状出售，适合大修后使用。</b>我们可在发运前于海南工厂对该机组进行再制造和重新喷漆。再制造机组享有 1 年 / 1,000 小时质保。<a href="index.html#reman" style="color:var(--orange);font-weight:600">了解再制造流程</a>' : u.cond === 'reman' ? '<b>质保：</b>1 年或 1,000 运行小时。' : u.cond === 'used' ? '<b>按验机现状出售，不提供质保。</b>购买前可安排到场或视频验机。' : '<b>全新未用库存。</b>欢迎索取全套文件和机况报告。'}</div>
-      <div class="acts"><a class="btn btn-orange" href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">通过 WhatsApp 咨询此机组 ${'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h11M9 4l4 4-4 4"/></svg>'}</a>
-      <a class="btn btn-line" href="mailto:wain@longpanoiltech.com?subject=${encodeURIComponent('现货咨询：' + name(u) + '（' + u.id + '）')}">发送邮件</a></div>`;
+      <div class="wr">${u.asis ? `${T.w_asis} <a href="index.html#reman" style="color:var(--orange);font-weight:600">${T.w_link}</a>` : u.cond === 'reman' ? T.w_reman : u.cond === 'used' ? T.w_used : T.w_new}</div>
+      <div class="acts"><a class="btn btn-orange" href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">${T.wa} ${'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h11M9 4l4 4-4 4"/></svg>'}</a>
+      <a class="btn btn-line" href="mailto:wain@longpanoiltech.com?subject=${encodeURIComponent(T.subj + ': ' + name(u) + ' (' + u.id + ')')}">${T.email}</a></div>`;
     show(0);
     modal.classList.add('on'); document.body.classList.add('lock');
     history.replaceState(null, '', '#' + u.id);

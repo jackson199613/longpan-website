@@ -1,0 +1,445 @@
+0	LP SeaSpark | Overhaul de motores en depósito aduanero y grupos electrógenos remanufacturados
+1	Overhaul en depósito aduanero
+2	Potencia remanufacturada
+3	Desde 2013
+4	Puerto de Libre Comercio de Hainan
+5	Zona de mantenimiento en depósito aduanero
+6	Iniciando
+7	Saltar
+8	Puerto de Libre Comercio de Hainan · China
+9	Reparación aduanera
+10	En stock
+11	Especificaciones
+12	Remanufactura
+13	Proyectos
+14	Empresa
+15	Contacto
+16	Pedir cotización
+17	Primer piloto de reparación en depósito aduanero fuera de zona franca aprobado por el gobierno de Hainan
+18	Overhaul de motores en depósito aduanero.
+19	Cero aranceles de importación.
+20	Motores marinos, grupos electrógenos y motores de camiones de fractura entran al Puerto de Libre Comercio de Hainan bajo control aduanero, se reparan y se prueban, y regresan a usted sin pagar aranceles de importación sobre el equipo.
+21	Cómo funciona la reparación aduanera
+22	Remanufacturado SeaSpark · En stock
+23	Reconstruidos y probados con carga al
+24	Equipos Caterpillar, Cummins, MTU, MWM y Jenbacher en nuestro patio de Hainan. Los equipos remanufacturados tienen garantía de 1 año / 1.000 horas e informe de pruebas.
+25	Ver stock
+26	Nuestro estándar
+27	EPC, inversión y O&amp;M
+28	Centrales eléctricas construidas, financiadas y
+29	en operación
+30	Centrales a gas natural, gas asociado, metano de carbón y biogás, desde la factibilidad hasta la operación a largo plazo.
+31	Hablar de un proyecto
+32	Ver nuestros proyectos
+33	Puerto de Libre Comercio de Hainan · China · Desde 2013
+34	Overhaul de motores en depósito aduanero
+35	Grupos electrógenos remanufacturados
+36	EPC y O&amp;M de centrales eléctricas
+37	Fundada en Hainan, China
+38	Superficie, a 3 km del puerto de Macun
+39	Ingenieros, técnicos y personal
+40	N.º 1
+41	Piloto de reparación aduanera fuera de zona franca en Hainan
+43	Qué hacemos
+44	Cuatro formas de mantener su energía en marcha
+45	Repare los motores que ya tiene, compre equipos reconstruidos y probados, o déjenos construir y operar toda la central.
+46	Solo en Hainan
+47	Reparación libre de aranceles y reexportación de motores marinos, de grupos electrógenos y de camiones de fractura.
+48	Cómo funciona
+49	Grupos remanufacturados
+50	Grupos a gas y diésel remanufacturados, usados y sin uso, con fotos y videos.
+51	Soluciones para centrales
+52	Proyectos EPC llave en mano, coinversión y O&amp;M a largo plazo.
+53	Ver proyectos
+54	Servicios petroleros
+55	Overhaul de unidades de potencia para equipos de perforación y flotas de fractura, y repuestos de perforación.
+56	Ver el caso 3512C
+57	Reparación aduanera
+58	El motor viaja. Su buque sigue en servicio.
+59	Con la política de mantenimiento en depósito aduanero del Puerto de Libre Comercio de Hainan, su equipo entra a China bajo supervisión aduanera, se repara en nuestras instalaciones y vuelve a salir. Usted paga la reparación, no la frontera.
+60	Arancel de importación sobre equipos en depósito
+61	Ago. 2025
+62	Piloto aprobado por la provincia de Hainan
+63	Motores de camiones de fractura reparados, ago. 2026
+64	Solicitar evaluación gratuita
+65	Consultar motores de intercambio
+66	Ruta de reparación aduanera
+67	Sin aranceles
+68	Contrato y autorización
+69	Envíe modelo, horas y fotos de la placa.
+70	Su sitio
+71	Entrada en depósito
+72	Ingresa a la zona aduanera sin arancel de importación.
+73	Puerto de Hainan
+74	Desarme e inspección
+75	Informe escrito de estado y cotización fija.
+76	Taller
+77	Overhaul y prueba
+78	Se reparan las piezas principales y se prueba con carga.
+79	Banco de pruebas
+80	Reexportación
+81	Se envía de vuelta con informe de pruebas y documentos.
+82	De vuelta a usted
+83	Productos
+84	Equipos remanufacturados, listos para embarque
+85	Grupos con motor Cummins reconstruidos en Hainan y probados al 50, 70, 100 y 110 % de carga antes de salir de nuestro banco de pruebas. Garantía: 1 año o 1.000 horas.
+86	Remanufacturado
+87	Tensión
+88	Prueba de carga
+89	Fotos y video
+90	Todos los equipos en stock
+91	Especificaciones serie SS
+92	¿Opera con gas?
+93	También suministramos grupos electrógenos a gas MTU y Caterpillar para gas asociado, metano de carbón y biogás. Envíe el análisis de su combustible y seleccionamos el motor.
+94	Enviar requisitos
+95	Estándar de remanufactura
+96	Reconstruidos, probados y certificados, uno por uno
+97	Un equipo usado se vende tal como está. Cada equipo SeaSpark se desarma, se reconstruye y se prueba en nuestro banco, y usted recibe toda la evidencia.
+98	Clasificación, desarme y pruebas
+99	Los componentes se separan, inspeccionan y seleccionan, con informe escrito de clasificación.
+100	Reparación y reacondicionamiento de componentes
+101	Reparación de precisión de cigüeñales y estatores; se reemplazan filtros, sensores y piezas de desgaste.
+102	Rearmado y pruebas
+103	Rearmado según norma; luego pruebas en vacío, con carga escalonada y de protecciones. Si no cumple, se rehace.
+104	Certificación y almacenamiento
+105	Placa de remanufactura, certificado y expediente electrónico para cada equipo.
+106	Lectura del banco de pruebas
+107	Prueba de carga, paso a paso
+108	La potencia se mantiene en cada escalón en nuestro banco de pruebas. En el último, el equipo trabaja por encima de su potencia nominal.
+109	Potencia nominal
+110	Calentamiento
+111	Parcial
+112	Nominal
+113	Sobrecarga
+114	Cada equipo se entrega con informe de pruebas, placa y certificado. Garantía: 1 año o 1.000 horas de operación.
+115	Soluciones
+116	Energía para los combustibles y sitios que otros evitan
+117	La mayoría de los exportadores solo vende grupos diésel. Nosotros también construimos y operamos centrales con gas asociado, metano de carbón y biogás.
+118	Gas asociado · CBM
+119	Campos de petróleo y gas
+120	Convierta el gas asociado que se quema y el metano de carbón en energía en sitio, y repare las unidades de potencia de equipos de perforación y flotas de fractura.
+121	Marina y navieras
+122	Motores principales reparados en Hainan mientras el buque sigue operando.
+123	Diésel o gas
+124	Centros de datos y hospitales
+125	Energía de respaldo y continua con equipos probados con carga.
+126	Offshore y sitios remotos
+127	Equipos y repuestos confiables donde no llega la red.
+128	También atendemos
+129	Plantas de biogás, rellenos sanitarios y aguas residuales
+130	Minas y parques industriales
+131	Edificios comerciales y granjas
+132	Centrales a gas independientes
+133	Hablar de su sitio
+134	Ciclo de vida completo
+135	Un solo socio para toda la vida de su equipo
+136	La mayoría de los proveedores vende un equipo y ahí termina. Nosotros lo acompañamos desde que lo certificamos hasta su retiro.
+137	Certificar
+138	Inspeccionar, clasificar y documentar cada equipo
+139	Reconstruir
+140	Reacondicionar o remanufacturar y probar con carga
+141	Exportar
+142	Documentos y envío a su puerto
+143	Recompra
+144	Recompramos equipos antiguos
+145	Diseño, construcción y puesta en marcha de centrales
+146	Invertir
+147	Coinversión con socios locales
+148	O&amp;M
+149	Operar, mantener y suministrar repuestos
+150	Equipos
+151	Servicios para centrales
+152	Proyectos
+153	Motores reparados. Centrales entregadas.
+154	Siete proyectos: desde la primera reparación aduanera fuera de zona franca en Hainan hasta un Cat 3616 de 4,8 MW y centrales en Uzbekistán.
+155	Reparación aduanera · 15 motores
+156	15 motores Cat 3512C de camiones de fractura
+157	Overhaul por lote en depósito aduanero, todos reexportados a tiempo.
+158	Reparación aduanera · 4,8 MW
+159	Grupo terrestre Cat 3616
+160	Probado a plena carga y reexportado.
+161	Reparación aduanera · 2 × 2.600 kW
+162	Dos grupos Cat 3608
+163	Recuperaron la potencia de fábrica.
+164	Central eléctrica
+165	Uzbekistán
+166	Cero fallas en servicio continuo.
+167	Sudeste Asiático
+168	Paquete de potencia completo con monitoreo remoto.
+169	Todos los proyectos
+170	Alcance global
+171	Del Puerto de Libre Comercio de Hainan a los sitios que necesitan energía
+172	Transporte, aduanas y logística en depósito aduanero gestionados desde nuestra base en la costa sur de China.
+173	Puertos, navieras y redes insulares
+174	Medio Oriente
+175	Petróleo, gas y flotas de fractura
+176	África
+177	Minería y energía fuera de red
+178	Asia Central
+179	Campos de gas e industria
+180	Credenciales
+181	Hitos que puede verificar
+182	Certificados
+183	Fundación en Hainan
+184	Comienza el comercio global de grupos electrógenos a gas usados.
+185	Certificación avanzada
+186	Empresa con certificación AEO avanzada, Aduana de Haikou.
+187	Piloto de reparación aduanera aprobado
+188	Primer piloto fuera de zona franca de Hainan, aprobado por el gobierno provincial.
+189	Dic. 2025
+190	Primera reparación aduanera declarada
+191	Primer equipo extranjero bajo el piloto, reportado por China News.
+192	Jun. 2026
+193	Feria de Energía de Shanghái
+194	25.ª Exposición Internacional de Energía y Grupos Electrógenos.
+195	Ago. 2026
+196	15 motores de fractura en depósito aduanero
+197	Reparados para un cliente extranjero, reportado por China News Service.
+198	Taller de reparación aduanera
+199	Inspección del cliente
+200	Motores 3512C en stock
+201	Envíenos la placa. Le devolvemos un plan.
+202	Un ingeniero responde en 24 horas con preguntas, un plan de reparación o una cotización.
+203	Gerente de Comercio Exterior
+204	Medio Oriente y Asia Central
+205	Sudeste Asiático y África
+206	Hainan Longpan Oilfield Technology Co., Ltd. (海南龙盘油田科技有限公司). Overhaul de motores en depósito aduanero, grupos electrógenos remanufacturados y usados, y servicios para centrales eléctricas desde el Puerto de Libre Comercio de Hainan, China.
+207	Jinma Modern Logistics Center, km 17 de Jinma Avenue, condado de Chengmai, Hainan, China
+208	Servicios
+209	Grupos electrógenos en stock
+210	EPC de centrales eléctricas
+211	Empresa
+212	Quiénes somos
+213	Síganos
+214	© 2026 Hainan Longpan Oilfield Technology Co., Ltd. Todos los derechos reservados.
+215	Puerto de Libre Comercio de Hainan, China
+216	Grupos electrógenos y motores en stock | LP SeaSpark
+217	Inicio
+218	En stock
+219	Grupos electrógenos
+220	en stock
+221	Equipos Caterpillar, Cummins, MTU, MWM y Jenbacher en nuestro patio de Hainan. Cada anuncio usa nuestras propias fotos y muchos incluyen video en funcionamiento. Pida fotos de la placa, informes de pruebas o una visita de inspección.
+222	Equipos publicados
+223	Con video en funcionamiento
+224	Rango en kW
+225	Marca
+226	Todos
+227	Motores a gas
+228	Estado
+229	Usado
+230	Sin uso
+231	Potencia
+232	equipos mostrados
+233	Remanufacturado: 1 año / 1.000 horas
+234	Los equipos remanufacturados tienen garantía de un año o 1.000 horas de operación.
+235	Usado: se vende según inspección
+236	Los equipos usados no tienen garantía. Pida fotos, videos o una inspección presencial o por video antes de comprar.
+237	¿No está en la lista?
+238	El stock cambia cada semana. Envíe el modelo, la potencia y la tensión que necesita y revisamos nuestro patio y el de nuestros socios.
+239	Las potencias son las declaradas para cada equipo (continua, salvo que se indique emergencia). Las horas de operación son las informadas por el propietario anterior. Disponibilidad y precio a pedido.
+240	¿Encontró un equipo? Pida el expediente completo.
+241	Envíe la referencia del equipo y la tensión y frecuencia de su sitio. Respondemos con fotos de la placa, horas, notas de estado y precio.
+242	Especificaciones de grupos electrógenos serie SS | LP SeaSpark
+243	Especificaciones
+244	Serie SS
+245	especificaciones
+246	Potencias y datos principales de los grupos electrógenos que remanufacturamos y suministramos bajo la serie SS de SeaSpark. Elija una marca y envíenos el modelo y la tensión y frecuencia de su sitio.
+247	Configuraciones
+248	kW de potencia continua
+249	Combustibles: diésel, gas, biogás, HFO, metanol
+250	Gas
+251	Media velocidad y HFO
+252	Metanol
+253	Diésel Caterpillar.
+254	Motores Cat series 3500 y 3600 y serie C, de 200 kW a 3 MW.
+255	Modelo de grupo
+256	Motor
+257	Continua
+258	Emergencia
+259	Frec.
+260	Velocidad
+261	Cilindros
+262	Cilindrada
+263	Consumo
+264	Aceite
+265	Refrigerante
+266	6 en línea
+267	Diésel Cummins.
+268	Del NTA855 al QSK78. La mayor parte de nuestro stock remanufacturado proviene de esta gama.
+269	Diésel MTU.
+270	Grupos MTU series 2000 y 4000 hasta 2.640 kW.
+271	Grupos electrógenos a gas.
+272	Motores a gas MWM, Jenbacher y MTU para gas natural, gas asociado, biogás y metano de carbón. Envíe el análisis de su gas y confirmamos la potencia.
+274	MTU (Alemania) 20V 4000 L32F (gas)
+275	Diésel de media velocidad y fuelóleo pesado.
+276	Grupos de media velocidad para centrales y sitios industriales, incluidas unidades de fuelóleo pesado (HFO) hasta 4.300 kW.
+278	8 en línea
+279	9 en línea
+280	Motores a metanol.
+281	Motores a metanol serie SS de 40 a 407 kW.
+282	Modelo de motor
+283	4 en línea
+284	Potencias continua y de emergencia a la frecuencia y velocidad indicadas. Datos de referencia; la potencia, tensión y configuración finales se confirman en la cotización. Equipos remanufacturados: garantía de 1 año o 1.000 horas.
+285	Ver equipos en stock
+286	Pedir ficha técnica
+287	¿Necesita una potencia que no está en la lista?
+288	Indíquenos la carga, tensión, frecuencia y combustible. Seleccionamos un motor y enviamos ficha técnica y cotización.
+289	Proyectos | Reparación aduanera y centrales eléctricas | LP SeaSpark
+290	Proyectos que hemos
+291	entregado
+292	Overhauls de motores en depósito aduanero para clientes extranjeros y proyectos de centrales del Sudeste Asiático a Asia Central. Cada caso indica el problema, lo que hicimos y el resultado.
+293	Reparación aduanera fuera de zona franca en Hainan
+294	Motores Cat 3512C en un solo lote
+295	Mayor equipo reparado
+296	El motor antes y después del overhaul
+297	Equipos petroleros
+298	PLC de Hainan
+299	Primera reparación aduanera fuera de zona franca del Puerto de Libre Comercio de Hainan
+300	Antecedentes
+301	La primera reparación en depósito aduanero realizada fuera de una zona franca en Hainan: un motor grande de un campo petrolero extranjero, reparado de forma transfronteriza bajo control aduanero. Rompió la antigua regla de que este tipo de reparación solo podía hacerse dentro de una zona franca.
+302	Problema del cliente
+303	El motor falló inesperadamente en el extranjero. La capacidad local de reparación era escasa, las cotizaciones altas y los repuestos tardaban meses. El campo petrolero se detuvo y las pérdidas se acumularon.
+304	Nuestra solución
+305	Con la política de mantenimiento en depósito aduanero de Hainan, el motor entró a nuestra planta bajo supervisión aduanera, recibió un overhaul completo con pruebas y puesta en marcha, y se reexportó conforme a las normas.
+306	Resultado
+307	La reparación costó mucho menos que en el extranjero, el trámite aduanero fue más simple y el plazo más corto. El motor se entregó funcionando y el campo reanudó operaciones rápidamente.
+308	Grupos electrógenos en contenedor en sitio
+309	Paquete de potencia
+310	Paquete para central eléctrica en el Sudeste Asiático
+311	Suministramos el paquete de potencia completo para una central en el Sudeste Asiático, con los grupos electrógenos como núcleo, para mejorar la infraestructura energética local y mantener el suministro a la red.
+312	La central está en un lugar remoto. Las largas cadenas de suministro hacían que los repuestos tardaran mucho, y no había un equipo especializado en sitio para operar las unidades o atender fallas.
+313	Grupos electrógenos configurados para el sitio, sistema de monitoreo remoto y visitas de inspección programadas, con soporte técnico y de mantenimiento continuo.
+314	Se resolvieron la falta de repuestos y los vacíos de posventa. La central opera de forma confiable todo el año y el suministro local es más estable y eficiente.
+315	La central al atardecer
+316	Subestación de la central
+317	Equipo en sitio
+318	Central eléctrica en Uzbekistán
+319	Un proyecto energético clave en Uzbekistán que suministra energía estable a la red local, y una pieza importante de la cooperación energética entre China y Uzbekistán.
+320	La central opera de forma continua, por lo que el equipo debe ser extremadamente confiable. El clima y las condiciones de operación son severos.
+321	Equipos de potencia configurados para el servicio, un equipo técnico destacado en sitio y un mecanismo de respuesta rápida que cubre toda la vida útil del equipo.
+322	El equipo ha operado sin fallas en servicio continuo. El cliente valoró muy bien el trabajo y el proyecto se convirtió en referencia de nuestra actividad energética en el exterior.
+323	Nuestro equipo con el cliente en sitio
+324	Cabinas de generadores entregadas
+325	Licitación pública
+326	Suministro de equipos
+327	Licitación pública ganada en Uzbekistán
+328	Participamos en una licitación pública abierta para suministrar equipos de infraestructura en Uzbekistán, en apoyo a la modernización industrial local.
+329	La licitación oficial fijó un nivel muy alto: requisitos estrictos y detallados sobre calificación del proveedor, calidad del equipo, plazo de entrega y cumplimiento de importación y exportación.
+330	Un equipo dedicado gestionó de principio a fin la revisión de calificaciones y los documentos de licitación, cumplió cada requisito técnico y mantuvo la entrega en plazo.
+331	Cumplimos todos los requisitos y entregamos a tiempo. El proyecto es un hito de nuestro trabajo en Asia Central y generó confianza con los socios locales.
+332	Además de entregar y poner en marcha los equipos, el proyecto ganó la confianza de nuestros socios locales y sentó las bases para más negocios en Asia Central.
+333	Motores 3512C en nuestro taller aduanero
+334	Motores cargados para reexportación
+336	Camiones de fractura
+337	15 motores Cat 3512C de camiones de fractura, reparados en depósito aduanero
+338	Overhaul por lote de 15 motores Caterpillar 3512C de camiones de fractura. Fue el primer gran proyecto de reparación aduanera de equipos petroleros bajo la política del Puerto de Libre Comercio de Hainan.
+339	Varios motores fallaron a la vez y la operación de fractura del cliente se detuvo por completo, con un alto costo diario. El cliente fijó exigencias estrictas de plazo, calidad y cumplimiento aduanero.
+340	Un overhaul completo estandarizado: desarme de precisión, ensayos no destructivos, reparación de componentes, rearmado y prueba completa del motor, todo bajo supervisión aduanera.
+341	Los 15 motores se repararon según norma y se reexportaron a tiempo. El tiempo de parada del cliente se redujo drásticamente, el campo volvió a operar y el cliente valoró muy bien el trabajo.
+342	Una reparación aduanera de referencia para equipos petroleros en Hainan, y prueba de nuestra capacidad para reparar por lotes motores diésel de alta potencia.
+343	Grupo Cat 3608 (2.600 kW) en nuestro taller
+345	2.600 kW cada uno
+346	Dos grupos terrestres Cat 3608, reparados en depósito aduanero
+347	Dos grupos terrestres Cat 3608 de alta potencia de un cliente extranjero habían operado durante años a alta carga en un sitio minero y energético. Las piezas principales estaban desgastadas y el rendimiento había caído.
+348	Ningún proveedor local podía reparar grupos Cat de 2.600 kW. Los equipos nuevos eran muy caros y, sin la reparación aduanera, los grupos habrían enfrentado altos aranceles y trámites complejos.
+349	Con nuestra licencia de reparación en depósito registrada ante la aduana, los grupos entraron a la planta para desarme completo, inspección por END, reparación y reemplazo de piezas principales y calibración de los sistemas de combustible, refrigeración y control. Tras superar la prueba a plena carga, se reexportaron.
+350	Ambos grupos recuperaron la potencia y estabilidad de fábrica. La vía aduanera redujo el costo total del cliente y evitó altos aranceles.
+351	Grupo electrógeno Cat 3616 (4,8 MW)
+352	Un Cat 3616 en nuestro taller de Hainan
+353	Grupo terrestre Cat 3616 (4,8 MW), reparado en depósito aduanero
+354	Un grupo terrestre Cat 3616 de 4,8 MW de una gran central extranjera había operado a plena carga durante años. Perdió potencia, presentó ruidos anormales y fallas en los sistemas de combustible y control. El cliente eligió la reparación aduanera transfronteriza.
+355	Muy pocos talleres en el extranjero pueden reparar un equipo terrestre de 4,8 MW. El grupo es grande y pesado, por lo que el sitio, el izaje, las pruebas y el cumplimiento aduanero debían ser correctos. Una reparación con importación ordinaria habría implicado altos aranceles.
+356	Totalmente bajo supervisión aduanera en nuestra base de Hainan: END y reparación del tren de potencia, puesta a punto de inyección, refrigeración y control eléctrico, y prueba a plena carga antes de la liberación aduanera y la reexportación.
+357	El equipo se entregó y hoy opera de forma confiable en servicio continuo, lo que confirma que podemos llevar equipos terrestres de la clase de 4 MW por reparación, pruebas y reexportación aduanera.
+358	Su proyecto
+359	¿Tiene un motor que necesita el mismo tratamiento?
+360	Envíe el modelo, las horas de operación y fotos de la placa. Respondemos con una ruta de reparación, los pasos aduaneros y una cotización.
+361	Solicitar evaluación
+362	Qué gestionamos
+363	De principio a fin
+364	Entrada en depósito y reexportación
+365	Trámite aduanero conforme a las normas de mantenimiento en depósito de Hainan.
+366	Aduana
+367	Desarme, END y reparación
+368	Motores diésel y a gas hasta la clase de 4 MW.
+369	Prueba a plena carga
+370	Probado y verificado antes de que el equipo salga.
+371	Cuéntenos sobre su proyecto.
+372	Overhaul, una central o una licitación: un ingeniero responde en 24 horas.
+373	Sobre Hainan Longpan (LP SeaSpark) | Base de reparación aduanera en el Puerto de Libre Comercio de Hainan
+374	Construida junto al puerto.
+375	Diseñada para el régimen aduanero.
+376	Hainan Longpan Oilfield Technology Co., Ltd. está a tres kilómetros al sur del puerto de Macun, el mayor puerto de carga de la provincia de Hainan. SeaSpark (海焱) es nuestra marca de reparación aduanera, remanufactura y energía.
+377	Superficie
+378	Empleados
+379	3 km
+380	Del puerto de Macun
+381	Quiénes somos
+382	El único parque aduanero independiente fuera de zona franca de Hainan
+383	Nuestro parque es el único parque aduanero independiente fuera de zona franca de la provincia de Hainan. Motores y grupos electrógenos del extranjero entran bajo control aduanero, se reparan o remanufacturan aquí y vuelven a salir, sin arancel de importación sobre el equipo.
+384	Contamos con la certificación AEO avanzada de la Aduana de Haikou, lo que significa un despacho más rápido para cada envío. Nuestro lema: comprar, vender, reparar, alquilar e invertir a escala global.
+385	Cuatro líneas de negocio
+386	Energía y potencia es nuestro negocio principal, junto con equipos de petróleo y gas para desarrollo en aguas profundas.
+387	Despacho rápido AEO, cero aranceles sobre equipos en depósito, fácil movimiento de fondos y personas, y un sólido equipo técnico.
+388	Los motores y grupos usados se reconstruyen para recuperar hasta el 90 % del rendimiento de un equipo nuevo.
+389	Centrales en el exterior
+390	EPC y operación (EPC+O) de centrales en el exterior, incluida la inversión, con tres décadas de experiencia en el sector eléctrico.
+391	Procesamiento con valor agregado
+392	Los bienes procesados en Hainan con al menos 30 % de valor agregado entran a China continental sin arancel de importación.
+393	MTU (Rolls-Royce)
+398	Bases de servicio
+399	Dos bases, una red de servicio
+400	Repare donde es más económico y reciba soporte donde opera su equipo.
+401	Hainan, China
+402	Base de reparación aduanera de Hainan
+403	Licencia de reparación en depósito fuera de zona franca aprobada por la aduana. Recibimos grandes equipos de potencia de cualquier parte del mundo para overhaul profundo bajo la política de «importar para reparar, reexportar al terminar», que reduce aranceles, trámites y tiempo de tránsito.
+404	Régimen aduanero
+405	Overhaul profundo
+406	Aduana más simple
+407	Sucursal de Malasia
+408	Centro de servicio del Sudeste Asiático
+409	Una red de servicio local para Singapur, Malasia, Indonesia y el resto del Sudeste Asiático: reparaciones cercanas, soporte técnico en sitio y respuesta rápida ante fallas, para que el equipo no tenga que viajar lejos.
+410	Respuesta local
+411	Reparación en sitio
+412	Menor costo
+413	Cómo trabajamos con usted
+414	Tres formas de colaborar
+415	Suministro de equipos, servicio técnico y soporte de proyectos, como una cadena completa o un eslabón a la vez.
+416	Grupos electrógenos y maquinaria de construcción nuevos y usados para exportación, de una cadena de suministro global con muchas marcas y categorías.
+417	Servicios de reparación
+418	Reparación de emergencia en sitio, reparación local en Malasia y reparación aduanera transfronteriza en Hainan, para reducir costos y tiempos de parada.
+419	Soporte de proyectos
+420	Apoyo en licitaciones, consultoría técnica y repuestos durante toda la vida de los proyectos en el exterior, de la planificación a la operación.
+421	Certificada y registrada
+422	Haga clic en un certificado para ampliarlo.
+423	Gestión de calidad · CQM / IQNET · Válido hasta el 12 de mayo de 2029
+424	Gestión ambiental · CQM / IQNET · Válido hasta el 12 de mayo de 2029
+425	Seguridad y salud en el trabajo · CQM / IQNET · Válido hasta el 12 de mayo de 2029
+426	Licencia comercial
+427	Registrada el 13 de nov. de 2013 · Condado de Chengmai, Hainan
+428	Certificación AEO avanzada
+429	Emitida por la Aduana de Haikou. Despacho aduanero rápido para envíos de reparación en depósito.
+430	Autorización Caterpillar
+431	Certificado de autorización para grupos electrógenos diésel y a gas natural Caterpillar.
+432	Licencia de reparación aduanera fuera de zona franca
+433	Mantenimiento en depósito registrado ante la aduana en el Puerto de Libre Comercio de Hainan.
+434	Visítenos
+435	Venga a ver los equipos antes de comprar
+436	Jinma Modern Logistics Center, km 17 de Jinma Avenue, condado de Chengmai, Hainan, China. Los clientes pueden inspeccionar el stock y presenciar las pruebas de carga.
+437	Reservar una visita
+438	Ver stock
+439	Hablemos de su equipo.
+440	Reparar, remanufacturar, comprar o construir: un ingeniero responde en 24 horas.
+441	Hainan Longpan Oilfield Technology (LP SeaSpark): overhaul de motores en depósito aduanero libre de aranceles en el Puerto de Libre Comercio de Hainan, grupos electrógenos Caterpillar, Cummins y MTU remanufacturados y usados en stock, y EPC, inversión y O&M de centrales eléctricas.
+442	Menú
+443	Destacados
+444	Datos de la empresa
+445	Motores que reparamos y remanufacturamos
+452	Grupos electrógenos y motores Caterpillar, Cummins, MTU, MWM y Jenbacher usados, remanufacturados y sin uso, en stock en Hainan, China. Fotos reales, videos en funcionamiento, horas y especificaciones.
+453	Cerrar
+454	Anterior
+455	Siguiente
+456	Especificaciones técnicas de grupos electrógenos remanufacturados serie SS a diésel, gas, fuelóleo pesado y metanol: Caterpillar, Cummins, MTU, MWM y Jenbacher, de 40 kW a 4.300 kW.
+457	Siete proyectos de Hainan Longpan (LP SeaSpark): overhauls en depósito aduanero de motores y grupos Cat 3512C, 3608 y 3616, y proyectos de centrales en el Sudeste Asiático y Uzbekistán.
+458	Hainan Longpan Oilfield Technology Co., Ltd., fundada en 2013: un predio de 130.000 m² a 3 km del puerto de Macun, el único parque aduanero independiente fuera de zona franca de Hainan, con certificación AEO de la Aduana de Haikou.
+459	Marcas de motores que reparamos y remanufacturamos

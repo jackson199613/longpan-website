@@ -679,11 +679,17 @@ body.lock{overflow:hidden}
 @media(max-width:560px){.rep{grid-template-columns:1fr;gap:14px;padding:20px}.rep .who b{font-size:28px}.rep .links a{font-size:17px}}
 
 /* language switch */
-.nav .lang{display:flex;flex:none;border:1px solid rgba(255,255,255,.4);font:600 13px/1 var(--f-mono);letter-spacing:.04em}
-.nav .lang a{padding:9px 10px;color:#E4DEFF;white-space:nowrap}
-.nav .lang a:hover{color:#fff;background:rgba(255,255,255,.12)}
-.nav .lang a.on{background:#fff;color:var(--logo);cursor:default}
-@media (max-width:1100px){.nav .lang{margin-left:auto}.nav .menu-btn{margin-left:0}}
+.nav .lang{position:relative;flex:none}
+.nav .lang button{display:flex;align-items:center;gap:7px;height:40px;padding:0 10px;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;font:600 13px/1 var(--f-mono);letter-spacing:.04em;cursor:pointer}
+.nav .lang button svg{width:17px;height:17px}.nav .lang button .cv{width:11px;height:11px;transition:transform .2s}
+.nav .lang ul{display:none;position:absolute;top:100%;right:0;min-width:150px;margin:0;padding:6px 0;list-style:none;background:#fff;box-shadow:0 14px 34px rgba(0,0,0,.28);border-top:3px solid var(--orange);z-index:60}
+.nav .lang:hover ul,.nav .lang:focus-within ul{display:block}
+.nav .lang:hover .cv,.nav .lang:focus-within .cv{transform:rotate(180deg)}
+.nav .lang ul a{display:block;padding:10px 16px;font:500 15px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",Tahoma,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink);white-space:nowrap}
+.nav .lang ul a::after{display:none}
+.nav .lang ul a:hover{background:#EEF0F3;color:var(--ink)}
+.nav .lang ul a.on{color:var(--orange);font-weight:700}
+@media (max-width:1100px){.nav .lang{margin-left:auto}.nav .menu-btn{margin-left:0}.nav.open .lang ul{display:none}.nav.open .lang:hover ul,.nav.open .lang:focus-within ul{display:block}}
 /* Chinese pages */
 html[lang^="zh"]{--f-head:"Barlow Condensed","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC",sans-serif;--f-body:"Barlow","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",system-ui,sans-serif;--f-mono:"IBM Plex Mono","PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",ui-monospace,monospace}
 html[lang^="zh"] h1,html[lang^="zh"] h2,html[lang^="zh"] h3,html[lang^="zh"] .h1{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:.01em}
@@ -698,3 +704,28 @@ html[lang^="zh"] .slide h1,html[lang^="zh"] .slide .h1{font-size:clamp(38px,min(
 html[lang^="zh"] .slide h1 em,html[lang^="zh"] .slide .h1 em{display:block}
 html[lang^="zh"] .case h2{font-size:clamp(30px,3.2vw,46px)}
 @media (max-width:720px){html[lang^="zh"] .slide h1,html[lang^="zh"] .slide .h1{font-size:38px}}
+/* Russian: Barlow has no Cyrillic */
+html[lang="ru"]{--f-head:"Roboto Condensed","Arial Narrow",Arial,sans-serif;--f-body:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+/* Persian / Arabic fonts */
+html[dir="rtl"]{--f-head:"Vazirmatn","Barlow Condensed",Tahoma,sans-serif;--f-body:"Vazirmatn",Tahoma,system-ui,sans-serif;--f-mono:"Vazirmatn","IBM Plex Mono",Tahoma,monospace}
+/* longer words: Spanish, Russian */
+html[lang="es"] h2,html[lang="ru"] h2{font-size:clamp(34px,4.3vw,64px);line-height:.98;overflow-wrap:break-word}
+html[lang="es"] .slide h1,html[lang="es"] .slide .h1,html[lang="ru"] .slide h1,html[lang="ru"] .slide .h1{font-size:clamp(40px,min(5.4vw,8vh),86px);line-height:.94;max-width:17ch}
+html[lang="es"] .phero h1,html[lang="ru"] .phero h1{font-size:clamp(40px,5.6vw,84px);line-height:.94;max-width:18ch}
+html[lang="es"] .global h2,html[lang="ru"] .global h2{font-size:clamp(36px,4.8vw,72px);max-width:22ch}
+html[lang="es"] .closing h2,html[lang="ru"] .closing h2{font-size:clamp(34px,4.4vw,66px)}
+html[lang="es"] .case h2,html[lang="ru"] .case h2{font-size:clamp(28px,3vw,44px)}
+html[lang="es"] .nav ul a,html[lang="ru"] .nav ul a{font-size:15px;padding:10px 9px;letter-spacing:.03em}
+html[lang="es"] .nav .wrap,html[lang="ru"] .nav .wrap{gap:18px}
+@media (max-width:720px){html[lang="es"] .slide h1,html[lang="es"] .slide .h1,html[lang="ru"] .slide h1,html[lang="ru"] .slide .h1{font-size:38px}}
+.nav ul a,.nav .btn{white-space:nowrap}
+.chain li{min-width:0}.chain h3{overflow-wrap:anywhere}
+html[lang="es"] .slide h1,html[lang="es"] .slide .h1,html[lang="ru"] .slide h1,html[lang="ru"] .slide .h1{font-size:clamp(36px,min(4.5vw,7vh),70px);line-height:.96;max-width:22ch}
+html[lang="ru"] .nav ul a{font-size:14px;padding:10px 7px;letter-spacing:.02em}
+html[lang="ru"] .nav .btn{padding:0 16px;font-size:14px}
+html[lang="ru"] .mq-track span{font-family:"Barlow Condensed","Roboto Condensed",sans-serif}
+html[lang="ru"] .chain h3{font-size:18px}
+@media (max-width:720px){html[lang="es"] .slide h1,html[lang="es"] .slide .h1,html[lang="ru"] .slide h1,html[lang="ru"] .slide .h1{font-size:34px}}
+.dots button{min-width:0}
+html[lang="ru"] .dots button,html[lang="es"] .dots button{overflow-wrap:anywhere}
+@media (max-width:720px){html[lang="ru"] .dots button{font-size:12px;letter-spacing:.02em}}
