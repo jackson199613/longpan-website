@@ -677,3 +677,24 @@ body.lock{overflow:hidden}
 .rep .links a:hover span{border-color:currentColor}
 .rep .links svg{width:22px;height:22px;flex:none}
 @media(max-width:560px){.rep{grid-template-columns:1fr;gap:14px;padding:20px}.rep .who b{font-size:28px}.rep .links a{font-size:17px}}
+
+/* language switch */
+.nav .lang{display:flex;flex:none;border:1px solid rgba(255,255,255,.4);font:600 13px/1 var(--f-mono);letter-spacing:.04em}
+.nav .lang a{padding:9px 10px;color:#E4DEFF;white-space:nowrap}
+.nav .lang a:hover{color:#fff;background:rgba(255,255,255,.12)}
+.nav .lang a.on{background:#fff;color:var(--logo);cursor:default}
+@media (max-width:1100px){.nav .lang{margin-left:auto}.nav .menu-btn{margin-left:0}}
+/* Chinese pages */
+html[lang^="zh"]{--f-head:"Barlow Condensed","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC",sans-serif;--f-body:"Barlow","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",system-ui,sans-serif;--f-mono:"IBM Plex Mono","PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",ui-monospace,monospace}
+html[lang^="zh"] h1,html[lang^="zh"] h2,html[lang^="zh"] h3,html[lang^="zh"] .h1{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:.01em}
+html[lang^="zh"] h2{font-size:clamp(32px,4vw,58px);line-height:1.16}
+html[lang^="zh"] h3{line-height:1.25}
+html[lang^="zh"] .global h2{font-size:clamp(34px,4.4vw,64px);max-width:none}
+html[lang^="zh"] .closing h2{font-size:clamp(34px,4.2vw,60px)}
+html[lang^="zh"] .phero h1{font-size:clamp(40px,5.4vw,78px);line-height:1.12;max-width:none}
+html[lang^="zh"] .lead,html[lang^="zh"] p{text-align:left;line-break:strict}
+html[lang^="zh"] body{line-height:1.75}
+html[lang^="zh"] .slide h1,html[lang^="zh"] .slide .h1{font-size:clamp(38px,min(5.4vw,8.4vh),84px);line-height:1.12;max-width:none}
+html[lang^="zh"] .slide h1 em,html[lang^="zh"] .slide .h1 em{display:block}
+html[lang^="zh"] .case h2{font-size:clamp(30px,3.2vw,46px)}
+@media (max-width:720px){html[lang^="zh"] .slide h1,html[lang^="zh"] .slide .h1{font-size:38px}}
