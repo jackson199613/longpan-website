@@ -609,3 +609,18 @@ D.update({
 'Business licence of Hainan Longpan Oilfield Technology Co., Ltd.': '海南龙盘油田科技有限公司营业执照',
 'Aerial view of the bonded repair workshop': '保税维修车间航拍',
 })
+
+# ---------- news page / new specs tab ----------
+D.update({
+"News": "新闻动态",
+"News | LP SeaSpark": "新闻动态 | 海焱 SeaSpark",
+"News and updates from Hainan Longpan (LP SeaSpark): bonded repair milestones, exhibitions and project deliveries.": "海南龙盘（海焱 SeaSpark）新闻动态：保税维修里程碑、展会和项目交付。",
+"Latest": "最新",
+"news": "动态",
+"Milestones, exhibitions and project updates from our bonded repair base in Hainan.": "来自我司海南保税维修基地的里程碑、展会和项目动态。",
+"Read the case": "查看案例",
+"More news will be posted here.": "更多新闻将在此发布。",
+"Other": "其他",
+"More models.": "更多机型",
+"Data for this category is being prepared. Contact us for the rating you need.": "该类别数据正在整理中，如需了解具体功率请联系我们。"
+})

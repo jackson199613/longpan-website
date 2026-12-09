@@ -15,7 +15,7 @@ sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'i18n'))
 import zh_dict
 from js_strings import JS_T, JS_CODE
 SITE = 'https://www.lpseaspark.com'
-PAGES = ['index', 'inventory', 'specs', 'cases', 'about']
+PAGES = ['index', 'inventory', 'specs', 'cases', 'news', 'about']
 # code: (folder, html lang, menu name, short label, rtl)
 LANGS = {'en': ('', 'en', 'English', 'EN', False), 'zh': ('cn', 'zh-CN', '中文', '中文', False),
          'es': ('es', 'es', 'Español', 'ES', False), 'ru': ('ru', 'ru', 'Русский', 'RU', False),

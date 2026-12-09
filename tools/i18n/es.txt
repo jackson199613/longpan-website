@@ -7,9 +7,9 @@
 6	Iniciando
 7	Saltar
 8	Puerto de Libre Comercio de Hainan · China
-9	Reparación aduanera
+9	Reparación
 10	En stock
-11	Especificaciones
+11	Datos técnicos
 12	Remanufactura
 13	Proyectos
 14	Empresa
@@ -443,3 +443,14 @@
 457	Siete proyectos de Hainan Longpan (LP SeaSpark): overhauls en depósito aduanero de motores y grupos Cat 3512C, 3608 y 3616, y proyectos de centrales en el Sudeste Asiático y Uzbekistán.
 458	Hainan Longpan Oilfield Technology Co., Ltd., fundada en 2013: un predio de 130.000 m² a 3 km del puerto de Macun, el único parque aduanero independiente fuera de zona franca de Hainan, con certificación AEO de la Aduana de Haikou.
 459	Marcas de motores que reparamos y remanufacturamos
+460	Noticias
+461	Noticias | LP SeaSpark
+462	Noticias y novedades de Hainan Longpan (LP SeaSpark): hitos de reparación aduanera, ferias y entregas de proyectos.
+463	Últimas
+464	noticias
+465	Hitos, ferias y novedades de proyectos desde nuestra base de reparación aduanera en Hainan.
+466	Ver el caso
+467	Aquí se publicarán más noticias.
+468	Otros
+469	Más modelos.
+470	Los datos de esta categoría están en preparación. Contáctenos para la potencia que necesita.
