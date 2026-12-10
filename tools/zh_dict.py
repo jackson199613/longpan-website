@@ -620,7 +620,7 @@ D.update({
 "Milestones, exhibitions and project updates from our bonded repair base in Hainan.": "来自我司海南保税维修基地的里程碑、展会和项目动态。",
 "Read the case": "查看案例",
 "More news will be posted here.": "更多新闻将在此发布。",
-"Other": "其他",
-"More models.": "更多机型",
+"Gas Turbine": "燃气轮机",
+"Gas turbines.": "燃气轮机",
 "Data for this category is being prepared. Contact us for the rating you need.": "该类别数据正在整理中，如需了解具体功率请联系我们。"
 })
